@@ -1,0 +1,39 @@
+# functions for each operation
+
+def add(a, b):
+    return a + b
+
+def subtract(a, b):
+    return a - b
+
+def multiply(a, b):
+    return a * b
+
+def divide(a, b):
+    if b == 0:
+        return "can't divide by zero"
+    return a / b
+
+# get numbers from user
+num1 = int(input("Enter first number: "))
+num2 = int(input("Enter second number: "))
+
+# ask what to do
+print("1 = add, 2 = subtract, 3 = multiply, 4 = divide")
+choice = int(input("Enter your choice: "))
+
+# run the right function
+if choice == 1:
+    result = add(num1, num2)
+    print("The answer is", result)
+elif choice == 2:
+    result = subtract(num1, num2)
+    print("The answer is", result)
+elif choice == 3:
+    result = multiply(num1, num2)
+    print("The answer is", result)
+elif choice == 4:
+    result = divide(num1, num2)
+    print("The answer is", result)
+else:
+    print("Not a valid choice")
